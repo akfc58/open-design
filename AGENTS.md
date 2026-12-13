@@ -25,6 +25,14 @@ Follow the applicable sections of [AGENT-GUIDE.md](./AGENT-GUIDE.md) before chan
 - Ports are governed by `tools-dev` flags: `--daemon-port` and `--web-port`.
 - `tools-dev` exports `OD_PORT` for the web proxy target and `OD_WEB_PORT` for the web listener; do not use `NEXT_PORT`.
 
+## Daemon data directory contract
+
+Before changing daemon storage, migrations, environment overrides or test isolation, follow the [daemon data directory contract](./AGENT-GUIDE.md#daemon-data-directory-contract).
+
+## Common commands
+
+See [common commands](./AGENT-GUIDE.md#common-commands) for workspace setup and package-specific checks.
+
 ## Root command boundary
 
 - Keep root scripts reserved for true repo-level checks and tools control-plane entrypoints: `pnpm guard`, `pnpm typecheck`, `pnpm tools-dev`, `pnpm tools-pack`, and `pnpm tools-serve`.
